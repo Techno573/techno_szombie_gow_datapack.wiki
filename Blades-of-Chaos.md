@@ -5,3 +5,4 @@
 ### Features
 - Upon right-clicking, do a special spinning attack to damage and light on fire nearby enemies.
 - Upon right-clicking while crouching, damage and pull nearby enemies closer.
+- While holding on offhand, give fire resistance to its wielder
