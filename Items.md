@@ -4,4 +4,4 @@
 - [Claws of Hades](https://github.com/Techno573/techno_szombie_gow_datapack/wiki/Claws-of-Hades)
 - [Draupnir Spear](https://github.com/Techno573/techno_szombie_gow_datapack/wiki/Draupnir-Spear)
 
-#Other Items
+# Other Items
