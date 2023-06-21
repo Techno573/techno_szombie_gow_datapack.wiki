@@ -5,3 +5,6 @@
 - Upon right-clicking, do a special spinning attack to damage and light on fire nearby enemies.
 - Upon right-clicking while crouching, damage and pull nearby enemies closer.
 - While holding on offhand, give fire resistance to its wielder
+
+## Upgrading
+This weapon can be upgraded by **droping it along with a Netherite Ingot and a Netherite Upgrade Smithing Template on the top of a Smithing Table**. You can also change it's skin to **Norse** or **Greek** by **dropping your weapon with an Iron Ingot or a Gold Ingot on the top of a Smithing Table**
