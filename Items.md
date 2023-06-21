@@ -5,3 +5,4 @@
 - [Draupnir Spear](https://github.com/Techno573/techno_szombie_gow_datapack/wiki/Draupnir-Spear)
 - [Mjolnir](https://github.com/Techno573/techno_szombie_gow_datapack/wiki/Mjolnir)
 # Other Items
+- [Gjallarhorn](https://github.com/Techno573/techno_szombie_gow_datapack/wiki/Gjallarhorn)
